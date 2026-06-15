@@ -1,0 +1,8 @@
+com\weather\model\ForecastResponse.class
+com\weather\model\WeatherResponse.class
+com\weather\model\ForecastItem.class
+com\weather\exception\GlobalExceptionHandler.class
+com\weather\service\WeatherService.class
+com\weather\controller\WeatherController.class
+com\weather\config\WebConfig.class
+com\weather\WeatherApplication.class
